@@ -3,6 +3,10 @@
 # Гальдозарьская Долина
 **GALDOZAR VALLEY 3D**　 ·　 Приключение от первого лица　 ·　 Godot 4.8
 
+[![Скачать для Windows x64](https://img.shields.io/badge/Windows_x64-Скачать%20ZIP-167365?style=for-the-badge)](https://github.com/BeeMan670/game/releases/download/v1.0.0/Galdozar_Valley_3D_1.0_Windows.zip)　 [![Скачать для macOS](https://img.shields.io/badge/macOS-Скачать%20ZIP-355579?style=for-the-badge)](https://github.com/BeeMan670/game/releases/download/v1.0.0/Galdozar_Valley_3D_1.0_Mac.zip)
+
+[Версия 1.0 · Инструкция и файлы релиза](https://github.com/BeeMan670/game/releases/tag/v1.0.0)
+
 ![Летняя деревня у подножия хребта](screenshots/valley.jpg)
 
 *Две деревни разделяет хребет. Чтобы соединить их дорогой, придётся первым пройти этот путь.*
