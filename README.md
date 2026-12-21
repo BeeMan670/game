@@ -3,9 +3,9 @@
 # Гальдозарьская Долина
 **GALDOZAR VALLEY 3D**　 ·　 Приключение от первого лица　 ·　 Godot 4.8
 
-[![Скачать для Windows x64](https://img.shields.io/badge/Windows_x64-Скачать%20ZIP-167365?style=for-the-badge)](https://github.com/BeeMan670/game/releases/download/v1.0.0/Galdozar_Valley_3D_1.0_Windows.zip)　 [![Скачать для macOS](https://img.shields.io/badge/macOS-Скачать%20ZIP-355579?style=for-the-badge)](https://github.com/BeeMan670/game/releases/download/v1.0.0/Galdozar_Valley_3D_1.0_Mac.zip)
+[![Скачать для Windows x64](https://img.shields.io/badge/Windows_x64-Скачать%20ZIP-167365?style=for-the-badge)](https://github.com/BeeMan670/game/releases/download/v1.0.1/Galdozar_3D_1.0.1_Windows.zip)　 [![Скачать для macOS](https://img.shields.io/badge/macOS-Скачать%20ZIP-355579?style=for-the-badge)](https://github.com/BeeMan670/game/releases/download/v1.0.1/Galdozar_3D_1.0.1_Mac.zip)
 
-[Версия 1.0 · Инструкция и файлы релиза](https://github.com/BeeMan670/game/releases/tag/v1.0.0)
+[Версия 1.0.1 · Инструкция и файлы релиза](https://github.com/BeeMan670/game/releases/tag/v1.0.1)
 
 ![Летняя деревня у подножия хребта](screenshots/valley.jpg)
 
@@ -19,7 +19,7 @@
 
 В браузере щёлкни внутри игры для захвата мыши. После выхода из меню щёлкни ещё раз, если курсор свободен.
 
-Ссылки на скачивание выше ведут на предыдущий выпуск **1.0**.
+[Играть в 3D в браузере](https://beeman67.itch.io/galdozar-valley-3d) · [Пройти первую часть](https://beeman67.itch.io/galdozar-valley)
 
 ## От палубы до перевала
 
@@ -77,6 +77,6 @@
 
 ---
 
-**Версия 1.0**　 ·　 Автор мира и игры — **Максим**　 ·　 Язык игры — русский
+**Версия 1.0.1**　 ·　 Автор мира и игры — **Максим**　 ·　 Язык игры — русский
 
 Все кадры сняты в игре. Здесь собраны материалы для знакомства с проектом. Исходный код и игровые ресурсы остаются закрытыми.
